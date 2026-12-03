@@ -1,40 +1,83 @@
-# Hello Android XR
-<img src="readme/hello_android_xr.gif" alt="Hello Android XR app" width="824" />
+# Android XR Samples (`xr-samples`)
 
-This repository contains an Android Studio project that provides a straightforward example of the
-basic functionality afforded to Android apps in Android XR, including 3D object rendering, material
-and texture overrides, animation, and changing object position.
+Sample applications demonstrating how to build [**Android XR**](https://www.android.com/xr/)
+experiences across **Immersive Experiences** (XR headsets) and **Augmented Experiences**
+(intelligent eyewear). See the [Android XR developer documentation](https://developer.android.com/develop/xr)
+for guides, API references, and design resources.
 
-For more information, please [read the documentation](https://developer.android.com/develop/xr).
+Each sample is a self-contained Android Studio / Gradle project — open an individual sample
+directory directly in Android Studio rather than the repository root.
 
-# Features
+> [!NOTE]
+> **Experimental Sample Code**
+>
+> This is not an officially supported Google product. These sample apps are reference
+> implementations intended for learning, prototyping, and starting points; review, adapt, and test
+> them thoroughly before shipping to end users.
 
-In the sample you can see an implementation of:
+## Immersive Experiences
 
-- Spatial Panels
-- Orbiters
-- Environments
-- 3D object rendering (Bugdroid model)
-- Material and texture overrides
-- Animation of the 3D object
-- Changing position of the 3D object
-- and more
+Spatial computing samples for Android XR headsets built with the Jetpack XR SDK. See
+[`immersive-experiences/`](./immersive-experiences/README.md).
 
-# 💻 Development Environment
+<table>
+  <tbody>
+    <tr>
+      <td align="center" width="104">
+        <a href="./immersive-experiences/hello-android-xr/README.md">
+          <img src="./immersive-experiences/hello-android-xr/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" width="64" alt="Hello Android XR icon" />
+        </a>
+      </td>
+      <td>
+        <a href="./immersive-experiences/hello-android-xr/README.md"><strong>Hello Android XR</strong></a> (<code>immersive-experiences/hello-android-xr</code>)<br />
+        Foundational Android XR sample demonstrating spatial panels, orbiters, custom environments, and 3D object rendering (Bugdroid GLTF model, materials, and animation) with the Jetpack XR SDK.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-**Hello Android XR** uses the Gradle build system and can be imported directly into Android Studio.
-Ensure you have the latest Canary version available, and update the XR emulator image in Android
-Studio's SDK Manager before creating a new XR Emulator. The Canary version of Android Studio is
-available [here](https://developer.android.com/studio/preview).
+## Augmented Experiences
 
-# Additional Resources
+Standalone sample apps for intelligent eyewear paired with companion mobile experiences. See
+[`augmented-experiences/`](./augmented-experiences/README.md).
 
-- https://developer.android.com/xr
-- https://developer.android.com/develop/xr
-- https://developer.android.com/design/ui/xr
-- https://developer.android.com/develop/xr#bootcamp
+<table>
+  <tbody>
+    <tr>
+      <td align="center" width="104">
+        <a href="./augmented-experiences/xr-museum-audio-tour/README.md">
+          <img src="./augmented-experiences/xr-museum-audio-tour/docs/images/ic_launcher.webp" width="64" alt="XR Museum Audio Tour icon" />
+        </a>
+      </td>
+      <td>
+        <a href="./augmented-experiences/xr-museum-audio-tour/README.md"><strong>XR Museum Audio Tour</strong></a> (<code>augmented-experiences/xr-museum-audio-tour</code>) <em>— Coming soon</em><br />
+        On-device AI museum guide for phone and connected intelligent eyewear using Jetpack Projected, ML Kit GenAI APIs, MediaPipe, and Gemini Nano for offline artwork identification, hands-free voice Q&amp;A, and printable QR gallery posters.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-# License
+## Development Environment
 
-**Hello Android XR** is distributed under the terms of the Apache License (Version 2.0). See the
-[license](LICENSE) for more information.
+Samples use the Gradle build system and are designed to be opened individually in Android Studio:
+
+1. Clone this repository.
+2. In Android Studio (**File → Open**), select a specific sample folder (for example,
+   `immersive-experiences/hello-android-xr`).
+3. Ensure you have a recent Android Studio preview/release and the required Android XR SDK &
+   emulator images installed via the SDK Manager. See each sample's `README.md` for exact build
+   and device requirements.
+
+## Additional Resources
+
+- [Android XR Overview](https://developer.android.com/xr)
+- [Develop for Android XR](https://developer.android.com/develop/xr)
+- [Design for Android XR](https://developer.android.com/design/ui/xr)
+- [Android XR Bootcamp](https://developer.android.com/develop/xr#bootcamp)
+
+## Contributing & License
+
+- **Contributing:** See [docs/contributing.md](./docs/contributing.md)
+- **Code of Conduct:** See [docs/code-of-conduct.md](./docs/code-of-conduct.md)
+- **License:** Distributed under the terms of the Apache License (Version 2.0) — see
+  [LICENSE](./LICENSE) for more information.
