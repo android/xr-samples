@@ -16,8 +16,19 @@ permissions:
   contents: read
 
 jobs:
-  build:
+  build-sample:
+    name: Build & Test (${{ matrix.sample }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        sample:
+          - immersive-experiences/hello-android-xr
+          # Add new standalone Gradle sample directories here as they are published, e.g.:
+          # - augmented-experiences/xr-museum-audio-tour
+    defaults:
+      run:
+        working-directory: ${{ matrix.sample }}
 
     steps:
       - uses: actions/checkout@v4
@@ -35,3 +46,15 @@ jobs:
 
       - name: Test
         run: ./gradlew test
+
+  # Stable summary check preserving the original `build` check name for branch protection.
+  build:
+    runs-on: ubuntu-latest
+    needs: build-sample
+    if: always()
+    steps:
+      - name: Verify all sample builds passed
+        if: ${{ needs.build-sample.result != 'success' }}
+        run: |
+          echo "One or more sample matrix jobs failed (result=${{ needs.build-sample.result }})." >&2
+          exit 1
