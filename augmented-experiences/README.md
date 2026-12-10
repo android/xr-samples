@@ -103,7 +103,7 @@ cd augmented-experiences/<sample-name>
 
 - [Android XR Overview](https://developer.android.com/xr) • [XR Device Types](https://developer.android.com/develop/xr/devices)
 - [Develop for Android XR](https://developer.android.com/develop/xr) • [Create Your First Activity for Intelligent Eyewear](https://developer.android.com/develop/xr/jetpack-xr-sdk/glasses/first-activity)
-- [Design for Android XR](https://developer.android.com/design/ui/xr) • [Android XR Bootcamp](https://developer.android.com/develop/xr#bootcamp)
+- [Design for Android XR](https://developer.android.com/design/ui/xr)
 - [CameraX](https://developer.android.com/media/camera/camerax) • [ML Kit GenAI APIs](https://developers.google.com/ml-kit/genai) • [MediaPipe](https://developers.google.com/edge/mediapipe/solutions)
 
 ---
