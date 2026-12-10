@@ -73,7 +73,7 @@ connectivity.
 
 | To Perform... | Required Dependencies & Hardware |
 | :--- | :--- |
-| **Build the app** | Android Studio with Android Gradle Plugin (AGP) 9.5.2, JDK 17, and Android SDK Platform 37.2 (`compileSdk` configured as `release(37) { minorApiLevel = 2 }`). |
+| **Build the app** | Android Studio with Android Gradle Plugin (AGP) 9.5.3, JDK 17, and Android SDK Platform 37.2 (`compileSdk` configured as `release(37) { minorApiLevel = 2 }`). |
 | **Run the app** | An Android phone or tablet running Android 9 (API 28) or later. |
 | **On-Device AI Capabilities** | A device supporting Gemini Nano via AICore. *(Note: Network access is required on the first launch to download the AI model. Refer to [ML Kit GenAI APIs](https://developers.google.com/ml-kit/genai) for details.)* |
 | **Glasses Audio Tour** | A host phone running Android 16 (API 36) or later, paired with Android XR intelligent eyewear. |
@@ -178,7 +178,7 @@ connectivity.
     the collection's images.
   - *ML Kit Barcode Scanning:* Decodes the posters' QR codes from captured frames.
 - **Utilities & Build Pipeline:** ZXing (QR code generation), Coil 3 (asynchronous image loading),
-  Gradle Version Catalogs (`gradle/libs.versions.toml`), AGP 9.5.2, and Kotlin 2.4.21.
+  Gradle Version Catalogs (`gradle/libs.versions.toml`), AGP 9.5.3, and Kotlin 2.5.0.
 
 ---
 

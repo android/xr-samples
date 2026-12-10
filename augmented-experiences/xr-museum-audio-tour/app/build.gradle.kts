@@ -21,7 +21,7 @@ plugins {
 
 android {
     namespace = "com.example.museumguide"
-    // Compose 1.13 (from the 2026.11.01 BOM) needs Android 37.1 or later to compile against.
+    // Compose 1.13 (from the 2026.12.00 BOM) needs Android 37.1 or later to compile against.
     compileSdk {
         version = release(37) {
             minorApiLevel = 2
