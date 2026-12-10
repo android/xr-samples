@@ -1,0 +1,4 @@
+## Artwork they are looking at
+<artwork>
+{{details}}
+</artwork>
