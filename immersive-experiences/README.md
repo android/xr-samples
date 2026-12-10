@@ -91,7 +91,7 @@ cd immersive-experiences/hello-android-xr
 
 - [Android XR Overview](https://developer.android.com/xr) • [XR Device Types](https://developer.android.com/develop/xr/devices)
 - [Develop for Android XR](https://developer.android.com/develop/xr) • [Design for Android XR](https://developer.android.com/design/ui/xr)
-- [Android XR Bootcamp](https://developer.android.com/develop/xr#bootcamp) • [Android Studio Preview](https://developer.android.com/studio/preview)
+- [Android Studio Preview](https://developer.android.com/studio/preview)
 
 ---
 

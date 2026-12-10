@@ -32,7 +32,6 @@ available [here](https://developer.android.com/studio/preview).
 - https://developer.android.com/xr
 - https://developer.android.com/develop/xr
 - https://developer.android.com/design/ui/xr
-- https://developer.android.com/develop/xr#bootcamp
 
 # License
 

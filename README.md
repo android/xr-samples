@@ -73,7 +73,6 @@ Samples use the Gradle build system and are designed to be opened individually i
 - [Android XR Overview](https://developer.android.com/xr)
 - [Develop for Android XR](https://developer.android.com/develop/xr)
 - [Design for Android XR](https://developer.android.com/design/ui/xr)
-- [Android XR Bootcamp](https://developer.android.com/develop/xr#bootcamp)
 
 ## Contributing & License
 
