@@ -24,8 +24,8 @@ jobs:
       matrix:
         sample:
           - immersive-experiences/hello-android-xr
-          # Add new standalone Gradle sample directories here as they are published, e.g.:
-          # - augmented-experiences/xr-museum-audio-tour
+          - augmented-experiences/xr-museum-audio-tour
+          # Add new standalone Gradle sample directories here as they are published.
     defaults:
       run:
         working-directory: ${{ matrix.sample }}

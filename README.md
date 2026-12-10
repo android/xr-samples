@@ -50,8 +50,8 @@ Standalone sample apps for intelligent eyewear paired with companion mobile expe
         </a>
       </td>
       <td>
-        <a href="./augmented-experiences/xr-museum-audio-tour/README.md"><strong>XR Museum Audio Tour</strong></a> (<code>augmented-experiences/xr-museum-audio-tour</code>) <em>— Coming soon</em><br />
-        On-device AI museum guide for phone and connected intelligent eyewear using Jetpack Projected, ML Kit GenAI APIs, MediaPipe, and Gemini Nano for offline artwork identification, hands-free voice Q&amp;A, and printable QR gallery posters.
+        <a href="./augmented-experiences/xr-museum-audio-tour/README.md"><strong>XR Museum Audio Tour</strong></a> (<code>augmented-experiences/xr-museum-audio-tour</code>)<br />
+        On-device AI museum guide for phone and connected intelligent eyewear using Jetpack Projected, ML Kit GenAI APIs, MediaPipe, and Gemini Nano for offline artwork identification, spoken Q&amp;A, and printable QR gallery posters.
       </td>
     </tr>
   </tbody>

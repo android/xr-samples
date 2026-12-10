@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright 2026 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          https://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <!-- App -->
+    <string name="app_name">XR Museum Audio Tour</string>
+    <string name="glasses_activity_label">XR Museum Audio Tour</string>
+
+    <!-- Navigation -->
+    <string name="nav_live_tour">Live Tour</string>
+    <string name="nav_artworks">Artwork</string>
+    <string name="back_to_main">Back to main page</string>
+    <string name="back_to_artworks">Back to artwork</string>
+    <string name="view_full_screen">View full screen</string>
+    <string name="close_full_screen">Close full screen</string>
+
+    <!-- Live Tour: Gemini Nano status -->
+    <string name="model_checking">Checking for Gemini Nano…</string>
+    <string name="model_downloading">Downloading Gemini Nano…</string>
+    <string name="model_downloading_progress">Downloading Gemini Nano… %1$s</string>
+    <string name="model_unavailable">Gemini Nano is unavailable: %1$s You can still identify artwork by its poster\'s QR code, but you can\'t ask questions.</string>
+
+    <!-- Live Tour: glasses card -->
+    <string name="glasses_card_title">Glasses audio tour</string>
+    <string name="glasses_disconnected_message">Connect glasses to take the audio tour.</string>
+    <string name="glasses_connected_message">Your glasses are connected. Start the tour, then tap the touchpad on your glasses to identify the artwork in front of you.</string>
+    <string name="glasses_tour_active_message">Audio tour in progress. Tap the touchpad on your glasses to identify the artwork in front of you.</string>
+    <string name="launch_glasses">Start audio tour</string>
+    <string name="end_glasses_tour">End audio tour</string>
+    <string name="glasses_launch_failed">Could not start the tour on your glasses. Make sure they are connected and try again.</string>
+    <string name="glasses_camera_permission_denied">The audio tour needs camera access on both your phone and your glasses. Allow camera access for your glasses.</string>
+    <string name="glasses_tour_phone_camera_denied">The audio tour needs camera access on both your phone and your glasses. Allow phone camera access in Settings.</string>
+    <string name="glasses_microphone_hint">Allow the microphone to ask questions out loud.</string>
+
+    <!-- Live Tour: camera card -->
+    <string name="live_camera">Live Camera</string>
+    <string name="glasses_camera_label">Glasses Camera</string>
+    <string name="captured_photo_label">Your Photo</string>
+    <string name="captured_photo">Photo of the artwork you captured</string>
+    <string name="glasses_viewfinder_connecting">Connecting to your glasses\' camera…</string>
+    <string name="identify_artwork">Identify Artwork in View</string>
+    <string name="choose_photo">Choose a photo</string>
+    <string name="retake_photo">Take a new photo</string>
+    <string name="camera_permission_prompt">Tap Identify Artwork in View to turn on the camera.</string>
+    <string name="camera_permission_denied">Camera access is off. You can still choose a photo from your device, or allow camera access in Settings.</string>
+    <string name="capture_failed">Could not take the photo. Please try again.</string>
+    <string name="photo_load_failed">Could not open that photo. Please try another one.</string>
+
+    <!-- Live Tour: conversation -->
+    <string name="conversation_title">Conversation</string>
+    <string name="conversation_empty">Take a photo to start a conversation with your guide.</string>
+    <string name="expand_conversation">Expand conversation</string>
+    <string name="mute_guide">Mute the guide</string>
+    <string name="unmute_guide">Unmute the guide</string>
+    <string name="you">You</string>
+    <string name="guide">Guide</string>
+    <string name="guide_thinking">The guide is thinking…</string>
+    <string name="ask_question_hint">Ask a follow-up question</string>
+    <string name="send_question">Send question</string>
+    <string name="suggestion_artist">Who is the artist?</string>
+    <string name="suggestion_type">What type of artwork is it?</string>
+    <string name="suggestion_more">Tell me more about it</string>
+
+    <!-- Artworks: list and detail -->
+    <string name="artwork_number">Artwork #%1$d</string>
+    <string name="artwork_title">Artwork</string>
+    <string name="artwork_not_found">This artwork is not in the collection.</string>
+    <string name="section_type_medium">Artwork Type &amp; Medium</string>
+    <string name="section_about_artwork">About This Artwork</string>
+    <string name="section_about_artist">About the Artist</string>
+    <string name="section_what_to_look_for">What to Look For</string>
+
+    <!-- Spoken on intelligent eyewear -->
+    <string name="glasses_activity_started">The museum audio tour is ready. Tap the touchpad to identify a piece of art, then swipe forward to ask about it.</string>
+    <string name="glasses_camera_starting">The glasses camera is starting. Tap again in a moment.</string>
+    <string name="glasses_take_photo_first">Tap the touchpad to identify a piece of art first.</string>
+    <string name="glasses_ask_question">What would you like to know?</string>
+    <string name="glasses_question_not_heard">Sorry, I did not catch that. Swipe forward to ask again.</string>
+    <string name="glasses_preparing_to_listen">One moment while I get ready to listen.</string>
+    <string name="glasses_voice_questions_unavailable">Sorry, asking questions out loud is not available on this phone.</string>
+    <string name="glasses_question_more">Tell me more.</string>
+    <string name="glasses_identify_failed">Sorry, I could not identify that artwork. Make sure its QR code is in view, and tap the touchpad to try again.</string>
+
+    <!-- Artworks: printed posters -->
+    <string name="print_poster">Print Wall Poster</string>
+    <string name="print_all_posters">Print All Wall Posters</string>
+    <string name="print_job_all_posters">XR Museum Audio Tour wall posters</string>
+
+</resources>

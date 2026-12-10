@@ -10,7 +10,7 @@ projected eyewear experience built with **Jetpack Projected**, CameraX, and on-d
 > **Open a Sample Directory in Android Studio — NOT the Repository Root**
 >
 > There is intentionally **no root `settings.gradle.kts`, `build.gradle.kts`, or root `gradlew`**.
-> Once samples are published here, open any individual sample directory directly in Android Studio
+> Open any individual sample directory directly in Android Studio
 > (**File → Open → `augmented-experiences/<name>`**, for example
 > `augmented-experiences/xr-museum-audio-tour`).
 
@@ -31,7 +31,7 @@ Explore the standalone intelligent eyewear sample apps below — open each sampl
 architecture, setup, permissions, and testing details, or consult the official
 [Android XR Developer Documentation](https://developer.android.com/develop/xr).
 
-### <img src="./xr-museum-audio-tour/docs/images/ic_launcher.webp" width="36" height="36" align="absmiddle" alt="XR Museum Audio Tour icon" /> &nbsp;XR Museum Audio Tour ([`xr-museum-audio-tour`](./xr-museum-audio-tour/README.md)) *(Coming soon)*
+### <img src="./xr-museum-audio-tour/docs/images/ic_launcher.webp" width="36" height="36" align="absmiddle" alt="XR Museum Audio Tour icon" /> &nbsp;XR Museum Audio Tour ([`xr-museum-audio-tour`](./xr-museum-audio-tour/README.md))
 
 Interactive on-device AI museum guide delivering real-time audio guidance across a companion phone
 and connected intelligent eyewear. Bundles a curated public-domain artwork collection with built-in
@@ -39,12 +39,10 @@ PDF/wall-poster printing (embedding scannable QR codes so you can simulate a phy
 home), identifies artwork via **ML Kit Barcode Scanning** with **MediaPipe Image Embedder** visual
 fallback and **ML Kit Object Detection** artwork-boundary cropping, answers natural-language
 follow-up questions completely offline with **Gemini Nano** (ML Kit GenAI Prompt API), and handles
-hands-free spoken interaction using **ML Kit GenAI Text-to-Speech** and **ML Kit GenAI Speech
+spoken interaction using **ML Kit GenAI Text-to-Speech** and **ML Kit GenAI Speech
 Recognition** over **Jetpack Projected** and **CameraX** — degrading gracefully when Gemini Nano
 or eyewear hardware is not present.
 
-* **Status:** Placeholder — full Gradle project, source code, and CI integration publishing in an
-  upcoming update.
 * **Documentation:** [Sample README](./xr-museum-audio-tour/README.md)
 
 ---
@@ -56,7 +54,7 @@ or eyewear hardware is not present.
 | **Projected Runtime** | Jetpack Projected (`androidx.xr.projected`) | Projected & host `Context` resolution, glasses connection state, projected activity lifecycle, and eyewear touchpad input |
 | **Companion Mobile UI** | Jetpack Compose, Material 3 & Navigation 3 | Adaptive phone and tablet companion experiences with live tour controls, synced conversation views, and printable gallery posters |
 | **Camera Pipeline** | CameraX (`core`, `camera2`, `lifecycle`) | Capturing eyewear camera streams over a projected context and phone camera previews |
-| **On-Device GenAI** | ML Kit GenAI APIs (Prompt / Gemini Nano, Text-to-Speech, Speech Recognition) | Offline conversational artwork Q&A, natural spoken guide responses, and hands-free voice input |
+| **On-Device GenAI** | ML Kit GenAI APIs (Prompt / Gemini Nano, Text-to-Speech, Speech Recognition) | Offline conversational artwork Q&A, natural spoken guide responses, and voice input |
 | **On-Device Vision** | ML Kit Barcode Scanning, ML Kit Object Detection & MediaPipe Image Embedder | Printed QR poster decoding, artwork boundary cropping, and visual similarity fallback |
 
 ---
@@ -71,7 +69,7 @@ or eyewear hardware is not present.
   - **Phone-only testing:** An Android phone or tablet (with Gemini Nano via AICore for on-device
     GenAI features; core browsing, printing, and vision flows degrade gracefully without Gemini
     Nano).
-  - **Hands-free eyewear testing:** A compatible host phone paired with Android XR intelligent
+  - **Intelligent eyewear testing:** A compatible host phone paired with Android XR intelligent
     eyewear or the
     [Android XR glasses emulator](https://developer.android.com/develop/xr/jetpack-xr-sdk/run/create-avds/glasses#create-avd).
 
@@ -83,13 +81,12 @@ or eyewear hardware is not present.
 
 Each sample under `augmented-experiences/<name>/` is a self-contained Android Studio project (**no
 root `settings.gradle.kts`, `build.gradle.kts`, or root `gradlew`**). Choose **File → Open** and
-select a specific sample directory (for example `augmented-experiences/xr-museum-audio-tour` once
-published) — **do not open the repository root**.
+select a specific sample directory (for example `augmented-experiences/xr-museum-audio-tour`) —
+**do not open the repository root**.
 
 ### Command-Line Workflows
 
-Once a sample Gradle project is published under `augmented-experiences/<name>/`, standard Gradle
-tasks run directly inside its directory:
+Standard Gradle tasks run directly inside each sample directory:
 
 ```bash
 # Build, run local unit tests, and run lint inside an individual sample directory
@@ -135,7 +132,4 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-See [LICENSE](../LICENSE) for the full license text. The sample app icon is based on the Android
-robot, which is reproduced or modified from work created and shared by Google and used according to
-terms described in the
-[Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/).
+See [LICENSE](../LICENSE) for the full license text.
