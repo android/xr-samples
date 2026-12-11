@@ -120,7 +120,7 @@ connectivity.
 2. Launch the glasses audio tour:
    - **The first time, from your phone:** Navigate to the **Live Tour** tab, tap **Start
      audio tour** on the **Glasses audio tour** card, and accept the system permissions (phone
-     camera, microphone, Bluetooth, and glasses camera).
+     camera, microphone, and glasses camera).
    - **On later visits, from your glasses:** Once the permissions are granted, you can also ask
      Gemini on your glasses to *"Open the XR Museum Audio Tour on my glasses."*
 3. Once you hear the audio cue *"The museum audio tour is ready,"* navigate the tour using the glasses'
@@ -153,9 +153,8 @@ connectivity.
 - **Projected Permission Handling & Audio Routing:**
   - `GlassesActivity` streams the glasses' camera through a `ProjectedContext`. The app also holds
     the phone `CAMERA` permission, so the system doesn't interrupt the glasses' camera stream.
-  - Spoken questions are recorded through the phone's `hostDeviceContext`, using `RECORD_AUDIO` and
-    `BLUETOOTH_CONNECT` over Bluetooth HFP, rather than requesting microphone permission on the
-    glasses.
+  - Spoken questions are recorded through the phone's `hostDeviceContext`, using `RECORD_AUDIO`
+    over Bluetooth HFP.
 
 ---
 

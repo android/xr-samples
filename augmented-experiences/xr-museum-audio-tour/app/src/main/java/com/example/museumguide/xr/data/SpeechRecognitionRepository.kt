@@ -231,24 +231,11 @@ class MlKitSpeechRecognitionRepository(
             }
             // Routes voice communication audio through the glasses' microphone, if they're
             // connected over Bluetooth HFP; otherwise, the phone's microphone is used.
-            val hasBluetoothConnect =
-                ContextCompat.checkSelfPermission(
-                    hostContext,
-                    Manifest.permission.BLUETOOTH_CONNECT,
-                ) ==
-                    PackageManager.PERMISSION_GRANTED
             val hfpDevice =
-                if (hasBluetoothConnect) {
-                    audioManager?.availableCommunicationDevices?.firstOrNull {
-                        it.type == AudioDeviceInfo.TYPE_BLUETOOTH_SCO
-                    }
-                } else {
-                    null
+                audioManager?.availableCommunicationDevices?.firstOrNull {
+                    it.type == AudioDeviceInfo.TYPE_BLUETOOTH_SCO
                 }
-            if (hfpDevice != null) {
-                audioManager.mode = AudioManager.MODE_IN_COMMUNICATION
-                isUsingHfp = audioManager.setCommunicationDevice(hfpDevice)
-            }
+            if (hfpDevice != null) isUsingHfp = audioManager.setCommunicationDevice(hfpDevice)
             Log.d(TAG, if (isUsingHfp) "Recording from the glasses" else "Recording from the phone")
             record.startRecording()
             val buffer = ByteArray(bufferSize)
@@ -270,10 +257,7 @@ class MlKitSpeechRecognitionRepository(
                 if (record.recordingState == AudioRecord.RECORDSTATE_RECORDING) record.stop()
                 record.release()
             }
-            if (isUsingHfp) {
-                audioManager?.clearCommunicationDevice()
-                audioManager?.mode = AudioManager.MODE_NORMAL
-            }
+            if (isUsingHfp) audioManager?.clearCommunicationDevice()
             writeEnd.close()
         }
     }
