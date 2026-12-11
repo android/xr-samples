@@ -59,7 +59,14 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
 
-val PHONE_TOUR_PERMISSIONS: List<String> = phoneTourPermissionsForSdk()
+/**
+ * Phone permissions requested before the glasses audio tour starts:
+ * - [Manifest.permission.CAMERA] keeps the system from interrupting the glasses' camera stream.
+ * - [Manifest.permission.RECORD_AUDIO] records spoken questions from the glasses' microphone over
+ *   Bluetooth HFP.
+ */
+val PHONE_TOUR_PERMISSIONS: List<String> =
+    listOf(Manifest.permission.CAMERA, Manifest.permission.RECORD_AUDIO)
 
 /**
  * Projected activity for the audio tour. A touchpad tap sends the latest glasses camera frame to
@@ -615,25 +622,6 @@ fun resolveGlassesTapAction(
     isSpeaking || isAwaitingReply -> GlassesTapAction.StopGuide
     else -> GlassesTapAction.CapturePhoto
 }
-
-/**
- * Returns the phone permissions requested before the glasses audio tour starts:
- * - [Manifest.permission.CAMERA] keeps the system from interrupting the glasses' camera stream.
- * - [Manifest.permission.RECORD_AUDIO] and, where it exists,
- *   [Manifest.permission.BLUETOOTH_CONNECT] record spoken questions from the glasses' microphone
- *   over Bluetooth.
- */
-@SuppressLint("InlinedApi") // Guarded by sdkInt
-fun phoneTourPermissionsForSdk(sdkInt: Int = Build.VERSION.SDK_INT): List<String> =
-    if (sdkInt >= Build.VERSION_CODES.S) {
-        listOf(
-            Manifest.permission.CAMERA,
-            Manifest.permission.RECORD_AUDIO,
-            Manifest.permission.BLUETOOTH_CONNECT,
-        )
-    } else {
-        listOf(Manifest.permission.CAMERA, Manifest.permission.RECORD_AUDIO)
-    }
 
 /** Returns whether the phone [context] has all of [PHONE_TOUR_PERMISSIONS]. */
 fun hasPhoneTourPermissions(context: Context): Boolean = PHONE_TOUR_PERMISSIONS.all {

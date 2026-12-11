@@ -29,25 +29,8 @@ import org.junit.Test
 class GlassesPermissionsTest {
 
     @Test
-    fun phoneTourPermissionsForSdk_includesCameraAndAudioPermissions() {
-        assertEquals(
-            listOf(
-                Manifest.permission.CAMERA,
-                Manifest.permission.RECORD_AUDIO,
-                Manifest.permission.BLUETOOTH_CONNECT,
-            ),
-            phoneTourPermissionsForSdk(Build.VERSION_CODES.S),
-        )
-        assertEquals(
-            listOf(Manifest.permission.CAMERA, Manifest.permission.RECORD_AUDIO),
-            phoneTourPermissionsForSdk(Build.VERSION_CODES.R),
-        )
-    }
-
-    @Test
     fun hasPhoneTourPermissions_requiresCameraPermission() {
-        val grantedWithoutCamera =
-            setOf(Manifest.permission.RECORD_AUDIO, Manifest.permission.BLUETOOTH_CONNECT)
+        val grantedWithoutCamera = setOf(Manifest.permission.RECORD_AUDIO)
         assertFalse(hasPhoneTourPermissions(fakeContext(grantedPermissions = grantedWithoutCamera)))
 
         val allGranted = grantedWithoutCamera + Manifest.permission.CAMERA
